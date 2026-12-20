@@ -25,37 +25,34 @@
         <button>Plan Your Trip</button>
     </div>
     <section class="hero"></section>
-    <section class="place">
-        <h2>Travel to the worlds most popular places</h2>
-        <div class="places-grid">
-            <div class="card">
-                <div class="img">
-                    <img src="/public/pic2.jpg"
-                        alt="Italy">
-                </div>
-                <h4>Italy</h4>
-                <p>From Rs 1,200</p>
-            </div>
-            <div class="card">
-                <img src="https://img.magnific.com/premium-photo/abu-dhabi-luxury-hotels_1599306-152.jpg?semt=ais_hybrid&w=740&q=80"
-                    alt="Abu Dhabi">
-                <h4>Abu Dhabi</h4>
-                <p>From Rs 1,400</p>
-            </div>
-            <div class="card">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6SgwWaeAnxmgxI_zd0gVMNTXEotwGB6SfN-uF8Kka7BxApmNx6dBiU70&s=10"
-                    alt="China">
-                <h4>China</h4>
-                <p>From Rs 1,000</p>
-            </div>
-            <div class="card">
-                <img src="https://i0.wp.com/handluggageonly.co.uk/wp-content/uploads/2016/09/HandLuggageOnly-15.jpg?resize=1000%2C1500&ssl=1"
-                    alt="Australia">
-                <h4>Australia</h4>
-                <p>From Rs 1,500</p>
-            </div>
-        </div>
-    </section>
+    
+<section class="place">
+    <h2>Travel to the worlds most popular places</h2>
+    
+<form id="trip-form">
+    <h3>Add a New Trip</h3>
+
+    <input type="text" id="trip-title" placeholder="Trip Title" required>
+
+    <input type="text" id="trip-location" placeholder="Location" required>
+
+    <textarea id="trip-description" placeholder="Description"></textarea>
+
+    <input type="number" id="trip-price" placeholder="Price" min="0" required>
+
+    <input type="text" id="trip-duration" placeholder="Duration (e.g. 5 Days)">
+
+    <button type="submit">Add Trip</button>
+</form>
+
+<p id="form-message"></p>
+
+
+    <div class="places-grid" id="trips-container">
+        <p id="trips-message">Loading trips...</p>
+    </div>
+</section>
+
     <section class="about">
         <div class="about-text">
             <h2>About Us</h2>
